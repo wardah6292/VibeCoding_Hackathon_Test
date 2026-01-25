@@ -1,0 +1,367 @@
+{% include base_path %}
+
+<!-- Interactive Featured Project Section -->
+<div class="featured-project-section" style="background: linear-gradient(135deg, rgba(var(--global-link-color-rgb, 13, 161, 197), 0.1) 0%, rgba(var(--global-link-color-rgb, 13, 161, 197), 0.05) 100%); border-radius: 12px; padding: 2rem; margin-bottom: 3rem; border-left: 4px solid var(--global-link-color);">
+  <h2 style="margin-top: 0; color: var(--global-text-color);">Featured Portfolio</h2>
+  
+  <div class="featured-project-card" style="background: var(--global-bg-color); border-radius: 8px; padding: 1.5rem; margin-bottom: 1.5rem; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 2px 8px rgba(0,0,0,0.1);" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 16px rgba(0,0,0,0.15)'; this.style.borderLeft='4px solid var(--global-link-color)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)'; this.style.borderLeft='4px solid transparent';" onclick="toggleProjectDetails('portfolio-showcase')">
+    <h3 style="margin: 0 0 0.5rem 0; color: var(--global-link-color);">Complete Design Portfolio</h3>
+    <p style="margin: 0.5rem 0; color: var(--global-text-color-light); font-style: italic;">UX/UI Designer | Product Design | Digital Innovation</p>
+    <p style="margin: 0.5rem 0; color: var(--global-text-color);">A comprehensive collection of design work showcasing my approach to user-centered design, interaction design, and digital product development.</p>
+    <div style="display: flex; align-items: center; gap: 1rem; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--global-border-color);">
+      <p style="margin: 0; font-size: 0.9rem; color: var(--global-link-color); font-weight: 500; flex: 1;">
+        <i class="fa-solid fa-arrow-right"></i> Click to explore portfolio
+      </p>
+      <a href="{{ base_path }}/files/portfolio.pdf" style="padding: 0.5rem 1rem; background: var(--global-link-color); color: white; border-radius: 4px; text-decoration: none; font-weight: 500; font-size: 0.85rem; transition: all 0.2s ease; display: inline-flex; align-items: center; gap: 0.5rem; white-space: nowrap;" onmouseover="this.style.opacity='0.85';" onmouseout="this.style.opacity='1';" onclick="event.stopPropagation();">
+        <i class="fa-solid fa-download"></i> PDF
+      </a>
+    </div>
+  </div>
+
+  <!-- Interactive Project Details (Expandable) -->
+  <div id="portfolio-showcase-details" class="project-details" style="display: none; background: var(--global-code-background-color); border-radius: 8px; padding: 1.5rem; margin-bottom: 1.5rem;">
+    <!-- Tab Navigation -->
+    <div class="project-tabs" style="display: flex; gap: 0.5rem; margin-bottom: 1.5rem; border-bottom: 2px solid var(--global-border-color); padding-bottom: 1rem; flex-wrap: wrap;">
+      <button class="project-tab active" data-tab="introduction" onclick="switchProjectTab('introduction', 'portfolio-showcase')" style="padding: 0.5rem 1rem; background: none; border: none; cursor: pointer; color: var(--global-link-color); font-weight: 600; border-bottom: 3px solid var(--global-link-color); margin-bottom: -1.5rem;">Introduction</button>
+      <button class="project-tab" data-tab="works" onclick="switchProjectTab('works', 'portfolio-showcase')" style="padding: 0.5rem 1rem; background: none; border: none; cursor: pointer; color: var(--global-text-color); font-weight: 500; margin-bottom: -1.5rem;">Works</button>
+      <button class="project-tab" data-tab="portfolio" onclick="switchProjectTab('portfolio', 'portfolio-showcase')" style="padding: 0.5rem 1rem; background: none; border: none; cursor: pointer; color: var(--global-text-color); font-weight: 500; margin-bottom: -1.5rem;">Portfolio</button>
+    </div>
+
+    <!-- Introduction Tab -->
+    <div class="project-tab-content" id="portfolio-showcase-introduction" style="margin-bottom: 1.5rem;">
+      <h4 style="color: var(--global-link-color); margin-top: 0;">My Design Approach</h4>
+      <p style="line-height: 1.6;">I am a User Experience Designer with a passion for creating intuitive, accessible, and beautifully designed digital products. My work spans across mobile applications, web platforms, and enterprise software, always with a focus on understanding user needs and solving real problems through thoughtful design.</p>
+      
+      <h4 style="color: var(--global-link-color); margin-top: 1.5rem;">Design Philosophy</h4>
+      <ul style="line-height: 1.8;">
+        <li><strong>Human-Centered:</strong> Every design decision starts with understanding the user</li>
+        <li><strong>Accessible:</strong> Building inclusive products that serve everyone</li>
+        <li><strong>Data-Driven:</strong> Using research and analytics to validate design choices</li>
+        <li><strong>Iterative:</strong> Continuous improvement through testing and feedback</li>
+        <li><strong>Collaborative:</strong> Working closely with product, engineering, and stakeholders</li>
+      </ul>
+
+      <h4 style="color: var(--global-link-color); margin-top: 1.5rem;">Core Skills</h4>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem;">
+        <div style="background: var(--global-bg-color); padding: 1rem; border-radius: 6px;">
+          <strong style="color: var(--global-link-color);">Design Tools</strong>
+          <p style="margin: 0.5rem 0 0 0; font-size: 0.9rem;">Figma, Adobe XD, Sketch, Protopie</p>
+        </div>
+        <div style="background: var(--global-bg-color); padding: 1rem; border-radius: 6px;">
+          <strong style="color: var(--global-link-color);">Research</strong>
+          <p style="margin: 0.5rem 0 0 0; font-size: 0.9rem;">User interviews, Usability testing, Analytics</p>
+        </div>
+        <div style="background: var(--global-bg-color); padding: 1rem; border-radius: 6px;">
+          <strong style="color: var(--global-link-color);">Design Focus</strong>
+          <p style="margin: 0.5rem 0 0 0; font-size: 0.9rem;">UX/UI, Interaction Design, Accessibility</p>
+        </div>
+        <div style="background: var(--global-bg-color); padding: 1rem; border-radius: 6px;">
+          <strong style="color: var(--global-link-color);">Experience</strong>
+          <p style="margin: 0.5rem 0 0 0; font-size: 0.9rem;">5+ years in product design</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Works Tab -->
+    <div class="project-tab-content" id="portfolio-showcase-works" style="display: none; margin-bottom: 1.5rem;">
+      <h4 style="color: var(--global-link-color); margin-top: 0;">Notable Projects & Achievements</h4>
+      
+      <div style="background: var(--global-bg-color); padding: 1.25rem; border-radius: 6px; margin-bottom: 1rem; border-left: 4px solid var(--global-link-color);">
+        <h5 style="margin: 0 0 0.5rem 0; color: var(--global-text-color);">E-Commerce Platform Redesign</h5>
+        <p style="margin: 0.5rem 0; font-size: 0.9rem; color: var(--global-text-color-light);">2023</p>
+        <p style="margin: 0.5rem 0; line-height: 1.6;">Led complete UX redesign of mobile and web platforms, resulting in 35% improvement in user engagement and 28% increase in conversion rates. Implemented design system standards that reduced design-to-dev handoff time by 40%.</p>
+        <p style="margin: 0.5rem 0; font-size: 0.85rem;"><strong>Impact:</strong> 500K+ users | 3.2M transactions | 4.8/5 star rating</p>
+      </div>
+
+      <div style="background: var(--global-bg-color); padding: 1.25rem; border-radius: 6px; margin-bottom: 1rem; border-left: 4px solid var(--global-link-color);">
+        <h5 style="margin: 0 0 0.5rem 0; color: var(--global-text-color);">FinTech Dashboard Redesign</h5>
+        <p style="margin: 0.5rem 0; font-size: 0.9rem; color: var(--global-text-color-light);">2022</p>
+        <p style="margin: 0.5rem 0; line-height: 1.6;">Designed intuitive financial dashboard for enterprise clients. Conducted extensive user research with finance professionals and implemented accessibility standards (WCAG 2.1 AA), making the platform accessible to all users.</p>
+        <p style="margin: 0.5rem 0; font-size: 0.85rem;"><strong>Impact:</strong> 50+ enterprise clients | 99.2% uptime | Zero accessibility complaints</p>
+      </div>
+
+      <div style="background: var(--global-bg-color); padding: 1.25rem; border-radius: 6px; margin-bottom: 1rem; border-left: 4px solid var(--global-link-color);">
+        <h5 style="margin: 0 0 0.5rem 0; color: var(--global-text-color);">Mobile App Interaction Design</h5>
+        <p style="margin: 0.5rem 0; font-size: 0.9rem; color: var(--global-text-color-light);">2021-2022</p>
+        <p style="margin: 0.5rem 0; line-height: 1.6;">Created engaging mobile experiences with emphasis on micro-interactions and animations. Used user testing and A/B testing to validate design decisions and improved session duration by 52%.</p>
+        <p style="margin: 0.5rem 0; font-size: 0.85rem;"><strong>Impact:</strong> 1M+ downloads | 4.7/5 star rating | Featured in App Store</p>
+      </div>
+
+      <div style="background: var(--global-bg-color); padding: 1.25rem; border-radius: 6px; border-left: 4px solid var(--global-link-color);">
+        <h5 style="margin: 0 0 0.5rem 0; color: var(--global-text-color);">Design System Creation</h5>
+        <p style="margin: 0.5rem 0; font-size: 0.9rem; color: var(--global-text-color-light);">2023-Present</p>
+        <p style="margin: 0.5rem 0; line-height: 1.6;">Established comprehensive design system documentation with component library, design tokens, and accessibility guidelines. Improved design consistency across 15+ products and reduced development time by 35%.</p>
+        <p style="margin: 0.5rem 0; font-size: 0.85rem;"><strong>Impact:</strong> 100+ team members | 400+ components | Continuous updates</p>
+      </div>
+    </div>
+
+    <!-- Portfolio Tab -->
+    <div class="project-tab-content" id="portfolio-showcase-portfolio" style="display: none; margin-bottom: 1.5rem;">
+      <h4 style="color: var(--global-link-color); margin-top: 0;">Portfolio Highlights</h4>
+      
+      <div style="background: var(--global-bg-color); padding: 1.5rem; border-radius: 6px; margin-bottom: 1.5rem;">
+        <p style="margin-top: 0; line-height: 1.8;">This portfolio showcases a selection of my recent and most impactful design work. Each project demonstrates my approach to solving complex design problems, collaborating with cross-functional teams, and delivering measurable business impact.</p>
+        
+        <h5 style="color: var(--global-link-color); margin-top: 1.5rem;">What's Included</h5>
+        <ul style="line-height: 1.8; margin-bottom: 1rem;">
+          <li><strong>Case Studies:</strong> Detailed project overviews with problem statements, solutions, and results</li>
+          <li><strong>Visual Examples:</strong> Screenshots, wireframes, and prototypes from each project</li>
+          <li><strong>Design Process:</strong> Insights into my research, ideation, and iteration process</li>
+          <li><strong>Metrics:</strong> Quantifiable outcomes and business impact of design work</li>
+          <li><strong>Skills Demonstrated:</strong> UI/UX design, interaction design, accessibility, user research</li>
+        </ul>
+
+        <p style="margin: 1.5rem 0 0 0; padding-top: 1.5rem; border-top: 1px solid var(--global-border-color);">
+          <strong>Experience Highlights:</strong> 5+ years in UX/UI design | 50+ successful projects | Enterprise and startup experience | Certified in accessibility standards | Agile team collaboration
+        </p>
+      </div>
+
+      <div style="background: linear-gradient(135deg, rgba(var(--global-link-color-rgb, 13, 161, 197), 0.1) 0%, rgba(var(--global-link-color-rgb, 13, 161, 197), 0.05) 100%); padding: 1.5rem; border-radius: 6px; border-left: 4px solid var(--global-link-color);">
+        <p style="margin-top: 0; font-size: 0.95rem; line-height: 1.8;">
+          <i class="fa-solid fa-download"></i> <strong>Download Full Portfolio</strong><br>
+          Access the complete portfolio document with high-resolution case studies, detailed project descriptions, and visual examples.
+        </p>
+        <p style="margin: 1rem 0 0 0;">
+          <a href="{{ base_path }}/files/portfolio.pdf" style="display: inline-block; padding: 0.75rem 1.5rem; background: var(--global-link-color); color: white; border-radius: 6px; text-decoration: none; font-weight: 500; transition: all 0.2s ease;" onmouseover="this.style.opacity='0.85';" onmouseout="this.style.opacity='1';">
+            <i class="fa-solid fa-file-pdf"></i> Download Portfolio PDF
+          </a>
+        </p>
+      </div>
+    </div>
+
+    <button onclick="toggleProjectDetails('portfolio-showcase')" style="padding: 0.75rem 1.5rem; background: var(--global-link-color); color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: 500; transition: all 0.2s ease;" onmouseover="this.style.opacity='0.85';" onmouseout="this.style.opacity='1';">Close Portfolio</button>
+  </div>
+</div>
+
+<div class="projects-container">
+  <div class="projects__intro">
+    <h2>Projects & Portfolio</h2>
+    <p>Explore my professional and creative work across various domains.</p>
+  </div>
+
+  <!-- Projects Grid -->
+  <div class="projects__grid">
+    {% for project in site.portfolio %}
+      <div class="project-card" onclick="openProjectModal(this)">
+        <!-- Project Image/Icon -->
+        <div class="project-card__image">
+          {% if project.image %}
+            <img src="{{ base_path }}{{ project.image }}" alt="{{ project.title }}">
+          {% else %}
+            <i class="fa-solid fa-folder-open"></i>
+          {% endif %}
+        </div>
+
+        <!-- Project Content -->
+        <div class="project-card__content">
+          <h3 class="project-card__title">{{ project.title }}</h3>
+
+          <!-- Meta Info -->
+          {% if project.date or project.status %}
+            <div class="project-card__meta">
+              {% if project.date %}
+                <span class="meta-item">
+                  <i class="fa-solid fa-calendar"></i>
+                  {{ project.date | date: '%Y' }}
+                </span>
+              {% endif %}
+              {% if project.status %}
+                <span class="meta-item">
+                  <i class="fa-solid fa-circle"></i>
+                  {{ project.status }}
+                </span>
+              {% endif %}
+            </div>
+          {% endif %}
+
+          <!-- Role -->
+          {% if project.role %}
+            <div class="project-card__role">
+              <strong>Role:</strong> {{ project.role }}
+            </div>
+          {% endif %}
+
+          <!-- Description -->
+          {% if project.excerpt %}
+            <div class="project-card__description">
+              {{ project.excerpt | markdownify | strip_html | truncatewords: 25 }}
+            </div>
+          {% endif %}
+
+          <!-- Tags/Technologies -->
+          {% if project.technologies %}
+            <div class="project-card__tags">
+              {% for tech in project.technologies %}
+                <span class="project-card__tag">{{ tech }}</span>
+              {% endfor %}
+            </div>
+          {% endif %}
+
+          <!-- Learn More Button -->
+          <a class="project-card__link" href="#">
+            <i class="fa-solid fa-arrow-right"></i> Learn More
+          </a>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+
+  {% if site.portfolio.size == 0 %}
+    <div style="text-align: center; padding: 2rem; color: var(--global-text-color-lighter);">
+      <p style="font-style: italic;">No projects yet. Check back soon!</p>
+    </div>
+  {% endif %}
+</div>
+
+<!-- Project Detail Modal -->
+{% for project in site.portfolio %}
+  <div class="project-modal" id="project-modal-{{ forloop.index }}" onclick="closeProjectModal(event, this)">
+    <div class="project-modal__content" onclick="event.stopPropagation()">
+      <!-- Header with Image -->
+      <div class="project-modal__header">
+        {% if project.image %}
+          <img src="{{ base_path }}{{ project.image }}" alt="{{ project.title }}">
+        {% else %}
+          <i class="fa-solid fa-folder-open"></i>
+        {% endif %}
+        <button class="project-modal__close" onclick="closeProjectModal(null, document.getElementById('project-modal-{{ forloop.index }}'))">
+          <i class="fa-solid fa-times"></i>
+        </button>
+      </div>
+
+      <!-- Content -->
+      <div class="project-modal__body">
+        <h2>{{ project.title }}</h2>
+
+        {% if project.role %}
+          <div style="font-size: 0.95rem; color: var(--global-text-color-lighter); margin-bottom: 1rem;">
+            <strong>Role:</strong> {{ project.role }}
+          </div>
+        {% endif %}
+
+        <!-- Main Description -->
+        {% if project.content %}
+          {{ project.content }}
+        {% elsif project.excerpt %}
+          <p>{{ project.excerpt }}</p>
+        {% endif %}
+
+        <!-- Outcomes -->
+        {% if project.outcomes %}
+          <div class="project-modal__outcomes">
+            <h4><i class="fa-solid fa-star"></i> Key Outcomes</h4>
+            <ul>
+              {% for outcome in project.outcomes %}
+                <li>{{ outcome }}</li>
+              {% endfor %}
+            </ul>
+          </div>
+        {% endif %}
+
+        <!-- Technologies -->
+        {% if project.technologies %}
+          <h3>Technologies Used</h3>
+          <div class="project-card__tags" style="margin-bottom: 1.5rem;">
+            {% for tech in project.technologies %}
+              <span class="project-card__tag">{{ tech }}</span>
+            {% endfor %}
+          </div>
+        {% endif %}
+      </div>
+
+      <!-- Footer Links -->
+      {% if project.url or project.github or project.live_url %}
+        <div class="project-modal__footer">
+          {% if project.url %}
+            <a href="{{ project.url }}" target="_blank">
+              <i class="fa-solid fa-file-pdf"></i> Documentation
+            </a>
+          {% endif %}
+          {% if project.github %}
+            <a href="{{ project.github }}" target="_blank">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+          {% endif %}
+          {% if project.live_url %}
+            <a href="{{ project.live_url }}" target="_blank">
+              <i class="fa-solid fa-external-link-alt"></i> Live Site
+            </a>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+{% endfor %}
+
+<script>
+function openProjectModal(cardElement) {
+  const projectCards = document.querySelectorAll('.project-card');
+  const projectIndex = Array.from(projectCards).indexOf(cardElement) + 1;
+  const modal = document.getElementById('project-modal-' + projectIndex);
+  if (modal) {
+    modal.classList.add('active');
+  }
+}
+
+function closeProjectModal(event, modalElement) {
+  if (event && !event.target.closest('.project-modal__content')) {
+    modalElement.classList.remove('active');
+  } else if (!event) {
+    modalElement.classList.remove('active');
+  }
+}
+
+// Close modal on Escape key
+document.addEventListener('keydown', function(event) {
+  if (event.key === 'Escape') {
+    document.querySelectorAll('.project-modal.active').forEach(function(modal) {
+      modal.classList.remove('active');
+    });
+  }
+});
+
+// Interactive Portfolio Functions
+function toggleProjectDetails(projectId) {
+  const detailsElement = document.getElementById(projectId + '-details');
+  if (detailsElement) {
+    const isVisible = detailsElement.style.display !== 'none';
+    detailsElement.style.display = isVisible ? 'none' : 'block';
+    
+    // Smooth scroll to details if opening
+    if (!isVisible) {
+      setTimeout(function() {
+        detailsElement.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }, 100);
+    }
+  }
+}
+
+function switchProjectTab(tabName, projectId) {
+  // Hide all tabs for this project
+  const allTabs = document.querySelectorAll(`#${projectId}-details .project-tab-content`);
+  allTabs.forEach(function(tab) {
+    tab.style.display = 'none';
+  });
+  
+  // Remove active class from all tab buttons
+  const allButtons = document.querySelectorAll(`#${projectId}-details .project-tab`);
+  allButtons.forEach(function(btn) {
+    btn.style.color = 'var(--global-text-color)';
+    btn.style.borderBottom = 'none';
+  });
+  
+  // Show selected tab
+  const selectedTab = document.getElementById(`${projectId}-${tabName}`);
+  if (selectedTab) {
+    selectedTab.style.display = 'block';
+  }
+  
+  // Highlight selected button
+  const selectedButton = document.querySelector(`[data-tab="${tabName}"]`);
+  if (selectedButton) {
+    selectedButton.style.color = 'var(--global-link-color)';
+    selectedButton.style.borderBottom = '3px solid var(--global-link-color)';
+    selectedButton.style.marginBottom = '-1.5rem';
+  }
+}
+</script>

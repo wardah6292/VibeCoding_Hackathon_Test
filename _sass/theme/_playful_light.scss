@@ -1,0 +1,59 @@
+/* ==========================================================================
+    PLAYFUL THEME - LIGHT VERSION
+    ========================================================================== */
+/* A feminine, expressive light theme with vibrant pastels and engaging accents */
+
+/* Color codes used for the theme */
+$primary-color              : #d64a8a;  /* Playful pink */
+$gray                       : #7a8288;
+$dark-gray                  : mix(#000, $gray, 40%);
+$darker-gray                : mix(#000, $gray, 60%);
+$light-gray                 : mix(#fff, $gray, 50%);
+$lighter-gray               : mix(#fff, $gray, 90%);
+
+/* Playful accent colors */
+$accent-purple              : #9b5cb3;
+$accent-coral               : #ff7675;
+$accent-teal                : #20c997;
+$accent-gold                : #ffc107;
+
+/* Color codes used for the site */
+$danger-color               : #ee5f5b;
+$info-color                 : #d64a8a;
+$notice-color               : #7a8288;
+$success-color              : #20c997;
+$warning-color              : #ffc107;
+
+/* Other basic settings for the template */
+$border-radius              : 8px;  /* Slightly more rounded for playfulness */
+$box-shadow                 : 0 2px 8px rgba(214, 74, 138, 0.1);
+$global-transition          : all 0.3s ease-in-out;
+$masthead-height            : 70px;
+$navicon-width              : 28px;
+$navicon-height             : 4px;
+$sidebar-link-max-width     : 250px;
+$sidebar-screen-min-width   : 1024px;
+
+/* Default light playful theme for the site */
+:root.playful {
+    --global-base-color                 : #{$primary-color};
+    --global-bg-color                   : #fef7ff;  /* Subtle lavender tint */
+    --global-footer-bg-color            : #f5ebf8;  /* Lavender footer */
+    --global-border-color               : #e8d5f0;  /* Soft lavender border */
+    --global-dark-border-color          : #d4c0e0;  /* Slightly darker lavender */
+    --global-code-background-color      : #faf8fc;  /* Code block subtle lavender */
+    --global-code-text-color            : #{$darker-gray};
+    --global-fig-caption-color          : mix(#fff, #{$dark-gray}, 25%);
+    --global-link-color                 : #d64a8a;  /* Primary pink link */
+    --global-link-color-hover           : #b8366c;  /* Darker pink on hover */
+    --global-link-color-visited         : #d64a8a;  /* Keep playful on visited */
+    --global-masthead-link-color        : #{$dark-gray};
+    --global-masthead-link-color-hover  : #{$primary-color};
+    --global-text-color                 : #2d1b3d;  /* Deep purple text */
+    --global-text-color-light           : #{$light-gray};
+    --global-thead-color                : #f0e5f7;  /* Lavender table header */
+    --global-accent-purple              : #{$accent-purple};
+    --global-accent-coral               : #{$accent-coral};
+    --global-accent-teal                : #{$accent-teal};
+    --global-accent-gold                : #{$accent-gold};
+}

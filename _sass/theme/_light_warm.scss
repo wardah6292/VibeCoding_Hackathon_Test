@@ -1,0 +1,19 @@
+// Light Warm Theme
+// Warm tones for the light theme
+
+html[data-theme="light-warm"] {
+  --global-base-color: #d4a574;
+  --global-link-color: #c27803;
+  --global-visited-link-color: #a04f1a;
+  --global-masthead-background-color: #fff8f0;
+  --global-bg-color: #fffcf9;
+  --global-code-background-color: #f5e6d3;
+  --global-border-color: #d4a574;
+  --global-text-color: #2c1810;
+  --global-text-color-lighter: #5c4a38;
+  --global-info-background-color: #fef3eb;
+  --global-success-color: #8b6f47;
+  --global-warning-color: #d4a574;
+  --global-error-color: #b85c3c;
+  --global-notice-color: #d4a574;
+}

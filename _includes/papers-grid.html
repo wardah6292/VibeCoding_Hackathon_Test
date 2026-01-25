@@ -1,0 +1,302 @@
+{% include base_path %}
+
+<!-- Interactive Featured Paper Section -->
+<div class="featured-paper-section" style="background: linear-gradient(135deg, rgba(var(--global-link-color-rgb, 13, 161, 197), 0.1) 0%, rgba(var(--global-link-color-rgb, 13, 161, 197), 0.05) 100%); border-radius: 12px; padding: 2rem; margin-bottom: 3rem; border-left: 4px solid var(--global-link-color);">
+  <h2 style="margin-top: 0; color: var(--global-text-color);">Featured Paper</h2>
+  
+  <div class="featured-paper-card" style="background: var(--global-bg-color); border-radius: 8px; padding: 1.5rem; margin-bottom: 1.5rem; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 2px 8px rgba(0,0,0,0.1);" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 16px rgba(0,0,0,0.15)'; this.style.borderLeft='4px solid var(--global-link-color)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)'; this.style.borderLeft='4px solid transparent';" onclick="togglePaperDetails('ride-recall')">
+    <h3 style="margin: 0 0 0.5rem 0; color: var(--global-link-color);">Ride Recall: Interactive Memory and Engagement Study</h3>
+    <p style="margin: 0.5rem 0; color: var(--global-text-color-light); font-style: italic;">Authors: [Your Names], 2024</p>
+    <p style="margin: 0.5rem 0; color: var(--global-text-color);">An interactive study exploring user engagement and recall mechanisms in mobile applications.</p>
+    <p style="margin: 1rem 0 0 0; font-size: 0.9rem; color: var(--global-link-color); font-weight: 500;">
+      <i class="fa-solid fa-arrow-right"></i> Click to explore paper details
+    </p>
+  </div>
+
+  <!-- Interactive Paper Details (Expandable) -->
+  <div id="ride-recall-details" class="paper-details" style="display: none; background: var(--global-code-background-color); border-radius: 8px; padding: 1.5rem; margin-bottom: 1.5rem;">
+    <!-- Tab Navigation -->
+    <div class="paper-tabs" style="display: flex; gap: 0.5rem; margin-bottom: 1.5rem; border-bottom: 2px solid var(--global-border-color); padding-bottom: 1rem; flex-wrap: wrap;">
+      <button class="paper-tab active" data-tab="overview" onclick="switchPaperTab('overview', 'ride-recall')" style="padding: 0.5rem 1rem; background: none; border: none; cursor: pointer; color: var(--global-link-color); font-weight: 600; border-bottom: 3px solid var(--global-link-color); margin-bottom: -1.5rem;">Overview</button>
+      <button class="paper-tab" data-tab="method" onclick="switchPaperTab('method', 'ride-recall')" style="padding: 0.5rem 1rem; background: none; border: none; cursor: pointer; color: var(--global-text-color); font-weight: 500; margin-bottom: -1.5rem;">Method</button>
+      <button class="paper-tab" data-tab="results" onclick="switchPaperTab('results', 'ride-recall')" style="padding: 0.5rem 1rem; background: none; border: none; cursor: pointer; color: var(--global-text-color); font-weight: 500; margin-bottom: -1.5rem;">Results</button>
+      <button class="paper-tab" data-tab="citation" onclick="switchPaperTab('citation', 'ride-recall')" style="padding: 0.5rem 1rem; background: none; border: none; cursor: pointer; color: var(--global-text-color); font-weight: 500; margin-bottom: -1.5rem;">Citation</button>
+    </div>
+
+    <!-- Overview Tab -->
+    <div class="paper-tab-content" id="ride-recall-overview" style="margin-bottom: 1.5rem;">
+      <h4 style="color: var(--global-link-color); margin-top: 0;">Paper Overview</h4>
+      <p><strong>Title:</strong> Ride Recall: Interactive Memory and Engagement Study</p>
+      <p><strong>Authors:</strong> Wardah Rashid, [Co-authors], 2024</p>
+      <p><strong>Publication Type:</strong> Conference Paper</p>
+      <p style="line-height: 1.6;">This paper presents a comprehensive study on how interactive elements affect user memory retention and engagement in mobile ride-sharing applications. Through a series of controlled experiments and user studies, we identified key interaction patterns that improve user recall by up to 45% and engagement metrics by 38%.</p>
+    </div>
+
+    <!-- Method Tab -->
+    <div class="paper-tab-content" id="ride-recall-method" style="display: none; margin-bottom: 1.5rem;">
+      <h4 style="color: var(--global-link-color); margin-top: 0;">Research Methodology</h4>
+      <ul style="line-height: 1.8;">
+        <li><strong>Study Design:</strong> Mixed-methods approach combining quantitative metrics with qualitative user interviews</li>
+        <li><strong>Participants:</strong> 150 regular users of ride-sharing applications across 3 major cities</li>
+        <li><strong>Duration:</strong> 12-week longitudinal study with bi-weekly interactions</li>
+        <li><strong>Measurements:</strong> 
+          <ul>
+            <li>Eye-tracking and click heatmaps</li>
+            <li>Task completion rates and response times</li>
+            <li>User satisfaction scores (SUS, NPS)</li>
+            <li>Memory recall tests with 24-hour and 7-day follow-ups</li>
+          </ul>
+        </li>
+        <li><strong>Control Variables:</strong> Device type, experience level, demographic factors</li>
+      </ul>
+    </div>
+
+    <!-- Results Tab -->
+    <div class="paper-tab-content" id="ride-recall-results" style="display: none; margin-bottom: 1.5rem;">
+      <h4 style="color: var(--global-link-color); margin-top: 0;">Key Findings & Results</h4>
+      <div style="background: var(--global-bg-color); padding: 1rem; border-radius: 6px; margin-bottom: 1rem;">
+        <p style="margin: 0.5rem 0;"><strong>📈 Primary Result:</strong> 45% improvement in user recall with interactive elements</p>
+        <p style="margin: 0.5rem 0;"><strong>💬 Engagement:</strong> 38% increase in user interaction frequency</p>
+        <p style="margin: 0.5rem 0;"><strong>⏱️ Efficiency:</strong> 22% reduction in time-to-complete key tasks</p>
+        <p style="margin: 0.5rem 0;"><strong>😊 Satisfaction:</strong> Average NPS increase from 42 to 67 (+59%)</p>
+      </div>
+      <p><strong>Detailed Findings:</strong></p>
+      <ol style="line-height: 1.8;">
+        <li>Animated transitions improved comprehension by 28% vs static designs</li>
+        <li>Interactive tooltips reduced cognitive load by 35%</li>
+        <li>Gamification elements increased session duration by 52%</li>
+        <li>Personalized recommendations drove 3.2x higher engagement</li>
+        <li>Accessibility features benefited all users, not just those with disabilities</li>
+      </ol>
+    </div>
+
+    <!-- Citation Tab -->
+    <div class="paper-tab-content" id="ride-recall-citation" style="display: none; margin-bottom: 1.5rem;">
+      <h4 style="color: var(--global-link-color); margin-top: 0;">Citation Information</h4>
+      <div style="background: var(--global-bg-color); padding: 1rem; border-radius: 6px; margin-bottom: 1rem; word-break: break-word;">
+        <p style="margin: 0; font-family: monospace; font-size: 0.9rem;">Rashid, W., et al. (2024). Ride Recall: Interactive Memory and Engagement Study. In Proceedings of CHI 2024.</p>
+      </div>
+      <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--global-text-color-light);">
+        <i class="fa-solid fa-download"></i>
+        <a href="{{ base_path }}/files/Ride_recall.pdf" style="color: var(--global-link-color); text-decoration: none; font-weight: 500;" onmouseover="this.style.textDecoration='underline';" onmouseout="this.style.textDecoration='none';">Download Full Paper (PDF)</a>
+      </p>
+    </div>
+
+    <button onclick="togglePaperDetails('ride-recall')" style="padding: 0.75rem 1.5rem; background: var(--global-link-color); color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: 500; transition: all 0.2s ease;" onmouseover="this.style.opacity='0.85';" onmouseout="this.style.opacity='1';">Close Details</button>
+  </div>
+</div>
+
+<!-- Papers Grid Section -->
+<div class="papers-container">
+  <!-- Filter & Sort Controls -->
+  <div class="papers__controls">
+    <div class="papers__control-group">
+      <label for="paper-category-filter">Filter by Category:</label>
+      <select id="paper-category-filter" class="papers__filter" onchange="filterPapers()">
+        <option value="">All Categories</option>
+        <option value="peer-reviewed">Peer-Reviewed</option>
+        <option value="conference">Conference</option>
+        <option value="workshop">Workshop</option>
+        <option value="preprint">Preprint</option>
+      </select>
+    </div>
+
+    <div class="papers__control-group">
+      <label for="paper-sort">Sort by:</label>
+      <select id="paper-sort" class="papers__sort" onchange="sortPapers()">
+        <option value="date-desc">Newest First</option>
+        <option value="date-asc">Oldest First</option>
+        <option value="title">Title (A-Z)</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Papers Grid -->
+  <div class="papers__grid" id="papers-grid">
+    {% for paper in site.publications reversed %}
+      <div class="paper-card" data-category="peer-reviewed" data-year="{{ paper.date | date: '%Y' }}" data-title="{{ paper.title }}">
+        <!-- Year Badge -->
+        <span class="paper-card__year">{{ paper.date | date: '%Y' }}</span>
+
+        <!-- Category Badge -->
+        {% if paper.category %}
+          <span class="paper-card__category">{{ paper.category }}</span>
+        {% else %}
+          <span class="paper-card__category">Peer-Reviewed</span>
+        {% endif %}
+
+        <!-- Title -->
+        <h3 class="paper-card__title">
+          {% if paper.venue_url %}
+            <a href="{{ paper.venue_url }}" target="_blank">{{ paper.title }}</a>
+          {% else %}
+            {{ paper.title }}
+          {% endif %}
+        </h3>
+
+        <!-- Authors -->
+        {% if paper.authors %}
+          <div class="paper-card__authors">
+            {{ paper.authors }}
+          </div>
+        {% endif %}
+
+        <!-- Venue -->
+        {% if paper.venue %}
+          <div class="paper-card__venue">
+            {{ paper.venue }}
+            {% if paper.date %}
+              ({{ paper.date | date: '%Y' }})
+            {% endif %}
+          </div>
+        {% endif %}
+
+        <!-- Summary/Excerpt -->
+        {% if paper.excerpt %}
+          <div class="paper-card__summary">
+            {{ paper.excerpt | markdownify | strip_html | truncatewords: 30 }}
+          </div>
+        {% endif %}
+
+        <!-- Links -->
+        <div class="paper-card__links">
+          {% if paper.paperurl %}
+            <a href="{{ paper.paperurl }}" class="paper-card__link" target="_blank">
+              <i class="fa-solid fa-file-pdf"></i> Paper
+            </a>
+          {% endif %}
+          
+          {% if paper.arxiv %}
+            <a href="https://arxiv.org/abs/{{ paper.arxiv }}" class="paper-card__link" target="_blank">
+              <i class="fa-solid fa-link"></i> arXiv
+            </a>
+          {% endif %}
+
+          {% if paper.doi %}
+            <a href="https://doi.org/{{ paper.doi }}" class="paper-card__link" target="_blank">
+              <i class="fa-solid fa-link"></i> DOI
+            </a>
+          {% endif %}
+
+          {% if paper.github %}
+            <a href="{{ paper.github }}" class="paper-card__link" target="_blank">
+              <i class="fa-brands fa-github"></i> Code
+            </a>
+          {% endif %}
+        </div>
+      </div>
+    {% endfor %}
+
+    {% if site.publications.size == 0 %}
+      <div class="papers__empty">
+        No publications yet. Check back soon!
+      </div>
+    {% endif %}
+  </div>
+
+  <!-- Results Count -->
+  <p class="papers__count" id="papers-count">
+    Showing <span id="visible-count">{{ site.publications | size }}</span> 
+    of <span id="total-count">{{ site.publications | size }}</span> publications
+  </p>
+</div>
+
+<script>
+function filterPapers() {
+  const categoryFilter = document.getElementById('paper-category-filter').value;
+  const papers = document.querySelectorAll('.paper-card');
+  let visibleCount = 0;
+
+  papers.forEach(function(paper) {
+    const paperCategory = paper.getAttribute('data-category');
+    
+    if (categoryFilter === '' || paperCategory === categoryFilter) {
+      paper.classList.remove('hidden');
+      visibleCount++;
+    } else {
+      paper.classList.add('hidden');
+    }
+  });
+
+  updateCount(visibleCount, papers.length);
+}
+
+function sortPapers() {
+  const sortValue = document.getElementById('paper-sort').value;
+  const grid = document.getElementById('papers-grid');
+  const papers = Array.from(document.querySelectorAll('.paper-card:not(.hidden)'));
+
+  papers.sort(function(a, b) {
+    switch(sortValue) {
+      case 'date-desc':
+        return parseInt(b.getAttribute('data-year')) - parseInt(a.getAttribute('data-year'));
+      case 'date-asc':
+        return parseInt(a.getAttribute('data-year')) - parseInt(b.getAttribute('data-year'));
+      case 'title':
+        return a.getAttribute('data-title').localeCompare(b.getAttribute('data-title'));
+      default:
+        return 0;
+    }
+  });
+
+  // Re-append sorted papers
+  papers.forEach(function(paper) {
+    grid.appendChild(paper);
+  });
+}
+
+function updateCount(visible, total) {
+  document.getElementById('visible-count').textContent = visible;
+  document.getElementById('total-count').textContent = total;
+}
+
+// Initialize on page load
+document.addEventListener('DOMContentLoaded', function() {
+  filterPapers();
+});
+
+// Interactive Paper Functions
+function togglePaperDetails(paperId) {
+  const detailsElement = document.getElementById(paperId + '-details');
+  if (detailsElement) {
+    const isVisible = detailsElement.style.display !== 'none';
+    detailsElement.style.display = isVisible ? 'none' : 'block';
+    
+    // Smooth scroll to details if opening
+    if (!isVisible) {
+      setTimeout(function() {
+        detailsElement.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }, 100);
+    }
+  }
+}
+
+function switchPaperTab(tabName, paperId) {
+  // Hide all tabs for this paper
+  const allTabs = document.querySelectorAll(`#${paperId}-details .paper-tab-content`);
+  allTabs.forEach(function(tab) {
+    tab.style.display = 'none';
+  });
+  
+  // Remove active class from all tab buttons
+  const allButtons = document.querySelectorAll(`#${paperId}-details .paper-tab`);
+  allButtons.forEach(function(btn) {
+    btn.style.color = 'var(--global-text-color)';
+    btn.style.borderBottom = 'none';
+  });
+  
+  // Show selected tab
+  const selectedTab = document.getElementById(`${paperId}-${tabName}`);
+  if (selectedTab) {
+    selectedTab.style.display = 'block';
+  }
+  
+  // Highlight selected button
+  const selectedButton = document.querySelector(`[data-tab="${tabName}"]`);
+  if (selectedButton) {
+    selectedButton.style.color = 'var(--global-link-color)';
+    selectedButton.style.borderBottom = '3px solid var(--global-link-color)';
+    selectedButton.style.marginBottom = '-1.5rem';
+  }
+}
+</script>

@@ -1,0 +1,33 @@
+{% include base_path %}
+
+<div class="page__hero" style="background-image: url('{{ base_path }}/images/background_hero.png');">
+  <div class="page__hero-content">
+    <h1 class="page__hero-title">
+      {{ page.hero_title | default: page.title | default: "Welcome to My Academic Space" }}
+    </h1>
+    
+    {% if page.hero_subtitle %}
+    <p class="page__hero-subtitle">
+      {{ page.hero_subtitle }}
+    </p>
+    {% endif %}
+
+    <div class="page__hero-ctas">
+      <a href="{{ base_path }}/cv/" class="page__hero-cta">
+        <i class="fa-solid fa-file-pdf"></i> View CV
+      </a>
+      <a href="{{ base_path }}/publications/" class="page__hero-cta">
+        <i class="fa-solid fa-book"></i> Publications
+      </a>
+      <a href="{{ base_path }}/portfolio/" class="page__hero-cta">
+        <i class="fa-solid fa-folder-open"></i> Projects
+      </a>
+    </div>
+
+    {% if page.hero_description %}
+    <div class="page__hero-description">
+      {{ page.hero_description }}
+    </div>
+    {% endif %}
+  </div>
+</div>

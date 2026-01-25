@@ -18,8 +18,19 @@
               <a href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
             </li>
           {% endfor %}
-          <li id="theme-toggle" class="masthead__menu-item persist tail">
-            <a role="button" aria-labelledby="theme-icon"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></a>
+          <li id="theme-toggle" class="masthead__menu-item persist tail theme-toggle-wrapper">
+            <a role="button" aria-label="Theme options"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></a>
+            <div class="theme-menu hidden">
+              <button class="theme-menu-item" data-theme="light" onclick="setThemeByName('light'); event.preventDefault();">
+                <i class="fa-solid fa-sun"></i> <span>Light</span>
+              </button>
+              <button class="theme-menu-item" data-theme="dark" onclick="setThemeByName('dark'); event.preventDefault();">
+                <i class="fa-solid fa-moon"></i> <span>Dark</span>
+              </button>
+              <button class="theme-menu-item" data-theme="playful" onclick="setThemeByName('playful'); event.preventDefault();">
+                <i class="fa-solid fa-palette"></i> <span>Playful</span>
+              </button>
+            </div>
           </li>
         </ul>
         <ul class="hidden-links hidden"></ul>

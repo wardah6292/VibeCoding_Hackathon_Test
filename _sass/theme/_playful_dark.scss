@@ -1,0 +1,66 @@
+/* ==========================================================================
+    PLAYFUL THEME - DARK VERSION
+    ========================================================================== */
+/* A feminine, expressive dark theme with vibrant accents on a dark base */
+
+/* Color codes used for the theme */
+$primary-color              : #ff7cb2;  /* Bright playful pink */
+$gray                       : #7a8288;
+$dark-gray                  : mix(#000, $gray, 40%);
+$darker-gray                : mix(#000, $gray, 60%);
+$light-gray                 : mix(#fff, $gray, 50%);
+
+$background                 : #1a0f2e;  /* Deep purple-black base */
+$background-light           : #2d1b3d;  /* Slightly lighter for layering */
+$background-lighter         : #3d2b4d;  /* Even lighter for contrast */
+$text                       : #f5e6ff;  /* Light lavender text */
+$link                       : #ff7cb2;  /* Bright pink link */
+$link-dark                  : #ff5a9d;  /* Darker shade on hover */
+$link-light                 : #ffb3d9;  /* Lighter shade on visited */
+
+/* Playful accent colors */
+$accent-purple              : #b89bff;
+$accent-coral               : #ff8a80;
+$accent-teal                : #4dd0e1;
+$accent-gold                : #ffd54f;
+
+/* Color codes used for the site */
+$danger-color               : #ff6b6b;
+$info-color                 : #ff7cb2;
+$notice-color               : #b89bff;
+$success-color              : #4dd0e1;
+$warning-color              : #ffd54f;
+
+/* Other basic settings for the template */
+$border-radius              : 8px;  /* Slightly more rounded for playfulness */
+$box-shadow                 : 0 2px 12px rgba(255, 124, 178, 0.15);
+$global-transition          : all 0.3s ease-in-out;
+$masthead-height            : 70px;
+$navicon-width              : 28px;
+$navicon-height             : 4px;
+$sidebar-link-max-width     : 250px;
+$sidebar-screen-min-width   : 1024px;
+
+/* Playful dark theme for the site */
+html[data-theme="playful-dark"] {
+    --global-base-color                 : #{$primary-color};
+    --global-bg-color                   : #{$background};
+    --global-footer-bg-color            : #{$background-light};
+    --global-border-color               : #{$background-lighter};
+    --global-dark-border-color          : rgba(255, 124, 178, 0.2);
+    --global-code-background-color      : #{$background-light};
+    --global-code-text-color            : #{$text};
+    --global-fig-caption-color          : #{$link-light};
+    --global-link-color                 : #{$link};
+    --global-link-color-hover           : #{$link-dark};
+    --global-link-color-visited         : #{$link-light};
+    --global-masthead-link-color        : #{$text};
+    --global-masthead-link-color-hover  : #{$link};
+    --global-text-color                 : #{$text};
+    --global-text-color-light           : rgba(245, 230, 255, 0.7);
+    --global-thead-color                : #{$background-lighter};
+    --global-accent-purple              : #{$accent-purple};
+    --global-accent-coral               : #{$accent-coral};
+    --global-accent-teal                : #{$accent-teal};
+    --global-accent-gold                : #{$accent-gold};
+}

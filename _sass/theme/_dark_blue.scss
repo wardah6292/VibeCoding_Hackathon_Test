@@ -1,0 +1,19 @@
+// Dark Blue Theme
+// Blue accent theme for dark mode
+
+html[data-theme="dark-blue"] {
+  --global-base-color: #4eb3d3;
+  --global-link-color: #4eb3d3;
+  --global-visited-link-color: #3a8ab3;
+  --global-masthead-background-color: #1a1a1f;
+  --global-bg-color: #2a2a30;
+  --global-code-background-color: #3a3a42;
+  --global-border-color: #4eb3d3;
+  --global-text-color: #e6e6e6;
+  --global-text-color-lighter: #b0b0b0;
+  --global-info-background-color: #1f2a35;
+  --global-success-color: #4eb3d3;
+  --global-warning-color: #d4a574;
+  --global-error-color: #ff6b6b;
+  --global-notice-color: #4eb3d3;
+}

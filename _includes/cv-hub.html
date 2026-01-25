@@ -1,0 +1,176 @@
+{% include base_path %}
+
+<div class="cv-hub">
+  <div class="cv-hub__intro">
+    <h2>Curriculum Vitae</h2>
+    <p>Choose your preferred format to explore my academic background, experience, and accomplishments.</p>
+  </div>
+
+  <!-- CV Format Selector -->
+  <div class="cv-hub__formats">
+    <!-- Text CV -->
+    <div class="cv-format active" data-cv-format="text" onclick="switchCVFormat('text')">
+      <i class="fa-solid fa-file-lines cv-format__icon"></i>
+      <h3 class="cv-format__title">Text CV</h3>
+      <p class="cv-format__description">Traditional formatted curriculum vitae with full details.</p>
+      <button class="cv-format__cta">View Text CV</button>
+    </div>
+
+    <!-- Visual CV -->
+    <div class="cv-format" data-cv-format="visual" onclick="switchCVFormat('visual')">
+      <i class="fa-solid fa-image cv-format__icon"></i>
+      <h3 class="cv-format__title">Visual CV</h3>
+      <p class="cv-format__description">Infographic-style resume for visual learners.</p>
+      <button class="cv-format__cta">View Visual CV</button>
+    </div>
+
+    <!-- Audio CV -->
+    <div class="cv-format" data-cv-format="audio" onclick="switchCVFormat('audio')">
+      <i class="fa-solid fa-microphone cv-format__icon"></i>
+      <h3 class="cv-format__title">Audio CV</h3>
+      <p class="cv-format__description">Listen to my professional background with transcript.</p>
+      <button class="cv-format__cta">Play Audio CV</button>
+    </div>
+  </div>
+
+  <!-- CV Content Sections -->
+  
+  <!-- Text CV Content -->
+  <div class="cv-hub__content cv-format__text" id="cv-text-content">
+    <h3>Education</h3>
+    <ul>
+      <li><strong>Master's Degree in User Experience Design</strong> – THI, 2024
+        <br>Focus: Human-Centered Design & Digital Innovation
+      </li>
+      <li><strong>Bachelor's Degree in Computer Science</strong> – SirSyed University, 2019
+        <br>GPA: 3.3/4.0
+      </li>
+    </ul>
+
+    <h3>Professional Experience</h3>
+    <ul>
+      <li><strong>Sr UI/UX Designer</strong> – TPS WorldWide (2022 – 2023)
+        <ul>
+          <li>Led design of user-centric digital products serving 100K+ users</li>
+          <li>Conducted user research and usability testing to validate design decisions</li>
+          <li>Mentored junior designers and established design system standards</li>
+          <li>Improved product accessibility and compliance to WCAG 2.1 AA standards</li>
+        </ul>
+      </li>
+      <li><strong>UI/UX Designer</strong> – Design Agencies & Startups (2019 – 2022)
+        <ul>
+          <li>Designed interfaces for mobile and web applications across multiple industries</li>
+          <li>Collaborated with product and engineering teams in Agile environments</li>
+          <li>Created wireframes, prototypes, and high-fidelity designs using Figma</li>
+        </ul>
+      </li>
+    </ul>
+
+    <h3>Core Competencies</h3>
+    <ul>
+      <li><strong>Design Tools:</strong> Figma, Adobe XD, Sketch, Protopie, Adobe Creative Suite</li>
+      <li><strong>Research Methods:</strong> User Interviews, Surveys, Usability Testing, A/B Testing, Heatmap Analysis</li>
+      <li><strong>Design Skills:</strong> User Interface Design, User Experience Design, Interaction Design, Information Architecture, Accessibility (WCAG)</li>
+      <li><strong>Technical Skills:</strong> HTML/CSS basics, Design Systems, Responsive Design, Prototyping</li>
+      <li><strong>Methodologies:</strong> Design Thinking, Human-Centered Design, Agile/Scrum, Jobs to be Done (JTBD)</li>
+      <li><strong>Languages:</strong> English, Urdu, Hindi (Conversational)</li>
+    </ul>
+
+    <h3>Key Projects & Achievements</h3>
+    <ul>
+      <li>Redesigned e-commerce platform resulting in 35% improvement in user engagement</li>
+      <li>Led accessibility audit and remediation for SaaS product, achieving WCAG 2.1 AA compliance</li>
+      <li>Established design system documentation, reducing design-to-development handoff time by 40%</li>
+      <li>Designed and launched mobile application with 4.8/5 App Store rating</li>
+    </ul>
+
+    <p style="margin-top: 2rem; font-size: 0.9rem; color: var(--global-text-color-lighter);">
+      <i class="fa-solid fa-download"></i> 
+      <a href="{{ base_path }}/files/Wardah_Resume.pdf" style="color: var(--global-link-color);">Download PDF version</a>
+    </p>
+  </div>
+
+  <!-- Visual CV Content -->
+  <div class="cv-hub__content cv-format__visual hidden" id="cv-visual-content">
+    <div style="margin-bottom: 2rem;">
+      <h3>Visual Resume</h3>
+      <p>An infographic representation of my professional background, skills, and accomplishments.</p>
+    </div>
+    <img src="{{ base_path }}/images/Visual_CV.png" alt="Wardah's Visual Resume - Infographic CV with education, experience, and skills" style="max-width: 100%; height: auto; border-radius: 8px;">
+    <p style="margin-top: 1.5rem; font-size: 0.9rem; color: var(--global-text-color-lighter); text-align: center;">
+      <i class="fa-solid fa-lightbulb"></i> This visual representation highlights key aspects of my professional journey and expertise.
+    </p>
+    <p style="margin-top: 1.5rem; font-size: 0.9rem; color: var(--global-text-color-lighter); text-align: center;">
+      <i class="fa-solid fa-download"></i> 
+      <a href="{{ base_path }}/files/Wardah_Resume.pdf" style="color: var(--global-link-color);">Download resume as PDF</a>
+    </p>
+  </div>
+
+  <!-- Audio CV Content -->
+  <div class="cv-hub__content cv-format__audio hidden" id="cv-audio-content">
+    <div style="margin-bottom: 2rem;">
+      <h3>Audio CV</h3>
+      <p>Listen to my professional background and career highlights. A transcript is provided below for accessibility.</p>
+    </div>
+    
+    <div style="background-color: var(--global-code-background-color); padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem;">
+      <audio controls style="width: 100%; margin-bottom: 1rem;">
+        <source src="{{ base_path }}/files/audio_CV.m4a" type="audio/mp4">
+        Your browser does not support the audio element. <a href="{{ base_path }}/files/audio_CV.m4a">Download audio file</a>
+      </audio>
+      <p style="font-size: 0.85rem; color: var(--global-text-color-light); margin: 0;">
+        <i class="fa-solid fa-info-circle"></i> Audio duration: ~3 minutes
+      </p>
+    </div>
+
+    <div class="cv-format__transcript">
+      <h4><i class="fa-solid fa-closed-captioning"></i> Transcript</h4>
+      <p>
+        Hi, I'm Wardah Rashid, a UX/UI Designer with a passion for creating human-centered, accessible digital experiences. I hold a Master's degree in User Experience Design from THI, completed in 2024, and a Bachelor's degree in Computer Science from SirSyed University in 2019.
+      </p>
+      <p>
+        I've worked as a Senior UI/UX Designer at TPS WorldWide from 2022 to 2023, where I led the design of user-centric digital products that serve over 100,000 users. In that role, I conducted extensive user research and usability testing to validate design decisions, mentored junior designers, and helped establish design system standards that improved our workflow by 40%.
+      </p>
+      <p>
+        One of my key achievements was leading an accessibility audit and remediation project that brought our SaaS product to WCAG 2.1 AA compliance. I believe that accessibility isn't a feature—it's a fundamental right. Technology should be inclusive and serve everyone, regardless of their abilities.
+      </p>
+      <p>
+        I'm proficient in design tools like Figma, Adobe XD, and Sketch. I'm also well-versed in user research methodologies including interviews, surveys, usability testing, and A/B testing. My design philosophy is rooted in human-centered design principles and agile methodologies.
+      </p>
+      <p>
+        Beyond my professional work, I'm deeply interested in the intersection of design, technology, and social impact. I'm committed to creating products that are not just beautiful and functional, but also ethical and inclusive.
+      </p>
+      <p>
+        I'm actively seeking opportunities to collaborate on meaningful projects that push the boundaries of user experience design. If you're interested in discussing design, accessibility, or innovation, I'd love to connect. Thank you for listening!
+      </p>
+    </div>
+  </div>
+</div>
+
+<script>
+function switchCVFormat(format) {
+  // Hide all content
+  document.getElementById('cv-text-content').classList.add('hidden');
+  document.getElementById('cv-visual-content').classList.add('hidden');
+  document.getElementById('cv-audio-content').classList.add('hidden');
+
+  // Remove active class from all format buttons
+  document.querySelectorAll('.cv-format').forEach(function(btn) {
+    btn.classList.remove('active');
+  });
+
+  // Show selected content
+  document.getElementById('cv-' + format + '-content').classList.remove('hidden');
+
+  // Add active class to clicked button
+  document.querySelector('[data-cv-format="' + format + '"]').classList.add('active');
+
+  // Pause audio if switching away from audio format
+  if (format !== 'audio') {
+    var audio = document.querySelector('#cv-audio-content audio');
+    if (audio) {
+      audio.pause();
+    }
+  }
+}
+</script>

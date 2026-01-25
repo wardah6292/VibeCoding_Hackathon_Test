@@ -1,0 +1,19 @@
+// Dark Purple Theme
+// Purple accent theme for dark mode
+
+html[data-theme="dark-purple"] {
+  --global-base-color: #c59dd6;
+  --global-link-color: #b385c7;
+  --global-visited-link-color: #9a6fad;
+  --global-masthead-background-color: #1f1a28;
+  --global-bg-color: #2d2538;
+  --global-code-background-color: #3d3548;
+  --global-border-color: #c59dd6;
+  --global-text-color: #e6dde6;
+  --global-text-color-lighter: #b8adb8;
+  --global-info-background-color: #2a1f35;
+  --global-success-color: #b385c7;
+  --global-warning-color: #d4a574;
+  --global-error-color: #ff8fa3;
+  --global-notice-color: #c59dd6;
+}
